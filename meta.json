@@ -1,0 +1,13 @@
+{
+  "miteco_fecha": "01/12/2026 21:53:15",
+  "n_estaciones": 11550,
+  "pvpc_fecha": "2026-12-19",
+  "pvpc_fuente": "Red Eléctrica (REData)",
+  "dgt_publicacion": "2026-12-19T10:16:47.613+01:00",
+  "n_cargadores": 12221,
+  "actualizado_madrid": "19/12/2026 11:41",
+  "actualizado_iso": "2026-12-19T11:41:31.235387+01:00",
+  "errores": [
+    "MITECO: MITECO por provincias incompleto (0 estaciones)"
+  ]
+}
